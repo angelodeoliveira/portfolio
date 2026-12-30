@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" width="1170" height="480">
+<rect width="780" height="320" fill="white"/><g stroke="#90aabe" fill="none" stroke-width="2">
+<path fill="#eef5f8" d="M60 210L256 125H708L512 210Z"/><path d="M205 245L476 81M140 183H690M305 183V15" stroke-dasharray="6 6"/>
+<path d="M305 183L601 159V39Z" fill="#d2f3f6" stroke="#02848c" stroke-dasharray="6 6"/>
+<path d="M305 183L601 39" stroke="#07587e" stroke-width="5"/><path d="M374 149Q383 157 384 177" stroke="#02848c" stroke-width="4"/><path d="M385 134Q434 135 448 171" stroke="#df812b" stroke-width="4"/></g>
+<circle cx="305" cy="183" r="9" fill="#0c375b"/><g font-family="Arial,sans-serif" fill="#0c375b" font-size="21"><text x="393" y="156" fill="#02848c">θ</text><text x="447" y="142" fill="#ad541c">φ</text><text x="477" y="77">N</text><text x="676" y="173">E</text><text x="282" y="29">z</text><text x="149" y="274" fill="#007782">θ   Élévation / Elevation</text><text x="435" y="274" fill="#ad541c">φ   Azimut / Azimuth</text></g></svg>
